@@ -3,7 +3,14 @@
 @prefix : <http://ontologi.es/doap-deps#>.
 
 `App-Chit`
-	:runtime-requirement    [ :on "perl 5.010001"^^:CpanId ];
+	:runtime-requirement    [ :on "perl 5.020000"^^:CpanId ];
+	:runtime-requirement    [ :on "App::Cmd"^^:CpanId ];
+	:runtime-requirement    [ :on "AI::Chat"^^:CpanId ];
+	:runtime-requirement    [ :on "Path::Tiny"^^:CpanId ];
+	:runtime-requirement    [ :on "Cwd"^^:CpanId ];
+	:runtime-requirement    [ :on "Term::Spinner::Color"^^:CpanId ];
+	:runtime-requirement    [ :on "Term::ANSIColor"^^:CpanId ];
+	:runtime-requirement    [ :on "YAML::XS"^^:CpanId ];
 	:test-requirement       [ :on "Test2::V0"^^:CpanId ];
 	:test-requirement       [ :on "Test2::Tools::Spec"^^:CpanId ];
 	:test-requirement       [ :on "Test2::Require::AuthorTesting"^^:CpanId ];
