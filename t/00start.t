@@ -29,6 +29,7 @@ my @modules = qw(
 	Path::Tiny
 	Term::ANSIColor
 	Term::Spinner::Color
+	utf8::all
 	YAML::XS
 	Test2::V0
 );

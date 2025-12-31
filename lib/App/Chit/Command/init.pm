@@ -12,7 +12,7 @@ use Cwd qw( getcwd );
 use Path::Tiny qw( path );
 
 our $AUTHORITY = 'cpan:TOBYINK';
-our $VERSION   = '0.001000';
+our $VERSION   = '0.001001';
 
 sub abstract {
 	return "Initialize chit in the current working directory."

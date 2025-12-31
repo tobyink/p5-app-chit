@@ -153,6 +153,11 @@ pirate" or "You are a medieval jester who makes terrible jokes."
 
 Sets or shows the default temperature to use.
 
+=head1 ENVIRONMENT
+
+The environment variable C<OPENAI_API_KEY> needs to be set to a valid
+OpenAI API key.
+
 =head1 BUGS
 
 Please report any bugs to

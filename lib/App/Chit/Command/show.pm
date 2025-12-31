@@ -11,7 +11,7 @@ use App::Chit::Util ();
 use Term::ANSIColor qw( colored );
 
 our $AUTHORITY = 'cpan:TOBYINK';
-our $VERSION   = '0.001000';
+our $VERSION   = '0.001001';
 
 sub abstract {
 	return "Show recent chat history."

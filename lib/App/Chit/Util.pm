@@ -15,7 +15,7 @@ use constant CHIT_FILENAME => '.chit.yml';
 use constant CHIT_KEY_VAR  => 'OPENAI_API_KEY';
 
 our $AUTHORITY = 'cpan:TOBYINK';
-our $VERSION   = '0.001000';
+our $VERSION   = '0.001001';
 
 sub is_chit_dir ( $dir ) {
 	my $path = path( $dir );

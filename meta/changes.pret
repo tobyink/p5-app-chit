@@ -4,3 +4,10 @@
 	issued  2025-12-31;
 	label   "Initial release".
 
+`App-Chit 0.001001 cpan:TOBYINK`
+	issued  2025-12-31;
+	changeset [
+		item "Document use of environment variables."^^Documentation;
+		item "Add missing dependency (utf8::all)."^^Packaging;
+	].
+

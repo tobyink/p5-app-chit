@@ -10,7 +10,7 @@ use App::Cmd::Setup -app;
 use App::Chit::Util ();
 
 our $AUTHORITY = 'cpan:TOBYINK';
-our $VERSION   = '0.001000';
+our $VERSION   = '0.001001';
 
 sub default_command {
 	return "chat";
